@@ -4,11 +4,12 @@ This project aims to investigate the computational self-assembly of Icosahedral 
 
 ## Table of Contents
 
-- [[Background](https://github.com/alinacao2000/thermo_project/wiki/Home/_edit#Background)](#Background)
-- [[Objectives](https://github.com/alinacao2000/thermo_project/wiki/Home/_edit#Objectives)](#Objectives)
-- [[Methodology](https://github.com/alinacao2000/thermo_project/wiki/Home/_edit#Methodology)](#Methodology)
-- [[Results and Discussion](https://github.com/alinacao2000/thermo_project/wiki/Home/_edit#Results-and-Discussion)](#Results-and-Discussion)
-- [[Future Work](https://github.com/alinacao2000/thermo_project/wiki/Home/_edit#Future-Work)](#Future-Work)
+- [Background](#Background)
+- [Objectives](#Objectives)
+- [Methodology](#Methodology)
+- [Results and Discussion](#Results-and-Discussion)
+- [Future Work](#Future-Work)
+
 
 ---
 
